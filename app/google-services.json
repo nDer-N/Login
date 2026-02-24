@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1068394433564",
+    "project_id": "appfreaky-1",
+    "storage_bucket": "appfreaky-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068394433564:android:74a7c60e1b92a6e0a8a3d9",
+        "android_client_info": {
+          "package_name": "com.example.mubis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeNyiSKS8vPks1TiXmcDqNXt_StSeP7Kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
